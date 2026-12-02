@@ -88,7 +88,8 @@ plt.rcParams.update({
     "axes.prop_cycle": plt.cycler(color=PALETTE), "lines.linewidth": 1.6, "legend.frameon": False, "legend.fontsize": 8.5,
 })
 def save(fig, name):
-    fig.tight_layout(); fig.savefig(FIG / f"{name}.png", bbox_inches="tight"); plt.show()
+    fig.tight_layout(); fig.savefig(FIG / f"{name}.png", bbox_inches="tight")
+    display(fig); plt.close(fig)   # display() works even if a library switched matplotlib to a non-GUI backend
 
 # %% [markdown]
 # ## 1. Load the data

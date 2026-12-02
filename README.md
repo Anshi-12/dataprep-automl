@@ -8,9 +8,9 @@ In Part 2, AI **data agents** do the same EDA, and I audit their work against my
 ## 🎥 Video walkthroughs (code + user journey)
 | Video | Covers | Link |
 |---|---|---|
-| 1 | Part 1 (i): Tabular, NYC Airbnb: user journey + cell-by-cell code walkthrough + results | ▶️ **[YouTube: ADD LINK]**(https://youtu.be/ADD_LINK) |
-| 2 | Part 1 (ii): Time series, Household Power: user journey + code walkthrough + forecasting results | ▶️ **[YouTube: ADD LINK]**(https://youtu.be/ADD_LINK) |
-| 3 | Part 2: Agentic EDA. Colab Data Science Agent live + my Gemini agent + audit vs manual EDA | ▶️ **[YouTube: ADD LINK]**(https://youtu.be/ADD_LINK) |
+| 1 | Part 1 (i): Tabular, NYC Airbnb: user journey + cell-by-cell code walkthrough + results | ▶️ [https://youtu.be/EiCOz2L9WdE](https://youtu.be/EiCOz2L9WdE) |
+| 2 | Part 1 (ii): Time series, Household Power: user journey + code walkthrough + forecasting results | ▶️ [https://youtu.be/rhVZWdEPiI0](https://youtu.be/rhVZWdEPiI0) |
+| 3 | Part 2: Agentic EDA. Gemini code-execution agent: design, guardrails, autonomous run, verification and audit vs. manual EDA | ▶️ [https://youtu.be/RsdOJpCabok](https://youtu.be/RsdOJpCabok) |
 
 ## 📁 Repository
 ```
@@ -100,12 +100,6 @@ In Part 2, AI **data agents** do the same EDA, and I audit their work against my
 
 Both agents are scored against **14 ground-truth findings** from my manual EDA (Part 1), e.g. did the agent explain *why* `reviews_per_month` is missing,
 catch the $0 prices, and recognize the 30-night rule? Results and reflection: Section 5–6 of `03_agentic_eda_gemini_agent.ipynb`.
-
-| Metric | Colab DS Agent (A) | Gemini agent (B) |
-|---|---|---|
-| Ground-truth findings covered (of 14) | _fill after run_ | _fill after run_ |
-| Wrong / hallucinated claims caught in verification | | |
-| Time | | |
 
 ---
 
